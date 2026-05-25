@@ -1,2 +1,2 @@
-# ComputerShop_Management_Syste
+# ComputerShop_Management_System
 
