@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "D:\\git hub\\ComputerShop_Management_System\\GUI\\Product Management Form\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C86CB345-2624-499B-9B68-7D74607A72BD}|Product Management Form\\Product Management Form.csproj|d:\\git hub\\computershop_management_system\\gui\\product management form\\product management form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{C86CB345-2624-499B-9B68-7D74607A72BD}|Product Management Form\\Product Management Form.csproj|solutionrelative:product management form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C86CB345-2624-499B-9B68-7D74607A72BD}|Product Management Form\\Product Management Form.csproj|D:\\git hub\\ComputerShop_Management_System\\GUI\\Product Management Form\\product management form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C86CB345-2624-499B-9B68-7D74607A72BD}|Product Management Form\\Product Management Form.csproj|solutionrelative:product management form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C86CB345-2624-499B-9B68-7D74607A72BD}|Product Management Form\\Product Management Form.csproj|d:\\git hub\\computershop_management_system\\gui\\product management form\\product management form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C86CB345-2624-499B-9B68-7D74607A72BD}|Product Management Form\\Product Management Form.csproj|solutionrelative:product management form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,24 +18,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Form1.cs",
               "DocumentMoniker": "D:\\git hub\\ComputerShop_Management_System\\GUI\\Product Management Form\\Product Management Form\\Form1.cs",
               "RelativeDocumentMoniker": "Product Management Form\\Form1.cs",
               "ToolTip": "D:\\git hub\\ComputerShop_Management_System\\GUI\\Product Management Form\\Product Management Form\\Form1.cs",
               "RelativeToolTip": "Product Management Form\\Form1.cs",
-              "ViewState": "AgIAAHcAAAAAAAAAAAAswJgAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-03T16:17:40.132Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "D:\\git hub\\ComputerShop_Management_System\\GUI\\Product Management Form\\Product Management Form\\Form1.cs",
               "RelativeDocumentMoniker": "Product Management Form\\Form1.cs",

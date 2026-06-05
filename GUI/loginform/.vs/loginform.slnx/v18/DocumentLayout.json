@@ -1,14 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Chamodya Munasinghe\\Desktop\\new\\GUI\\loginform\\",
+  "WorkspaceRootPath": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|c:\\users\\chamodya munasinghe\\desktop\\new\\gui\\loginform\\loginform\\product_form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\product_form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|d:\\project\\github\\computershop_management_system\\gui\\loginform\\loginform\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|C:\\Users\\Chamodya Munasinghe\\Desktop\\new\\GUI\\loginform\\loginform\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ASUS\\OneDrive\\Desktop\\Shop-Management-System\\Additem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,31 +21,39 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "product_form.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Chamodya Munasinghe\\Desktop\\new\\GUI\\loginform\\loginform\\product_form.cs",
-              "RelativeDocumentMoniker": "loginform\\product_form.cs",
-              "ToolTip": "C:\\Users\\Chamodya Munasinghe\\Desktop\\new\\GUI\\loginform\\loginform\\product_form.cs [Design]",
-              "RelativeToolTip": "loginform\\product_form.cs [Design]",
+              "DocumentIndex": 2,
+              "Title": "Additem.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive\\Desktop\\Shop-Management-System\\Additem.cs",
+              "ToolTip": "C:\\Users\\ASUS\\OneDrive\\Desktop\\Shop-Management-System\\Additem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-04T06:43:35.026Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-06-05T16:18:02.812Z",
+              "IsPinned": true
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Chamodya Munasinghe\\Desktop\\new\\GUI\\loginform\\loginform\\Form1.cs",
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\Form1.cs",
               "RelativeDocumentMoniker": "loginform\\Form1.cs",
-              "ToolTip": "C:\\Users\\Chamodya Munasinghe\\Desktop\\new\\GUI\\loginform\\loginform\\Form1.cs [Design]",
+              "ToolTip": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\Form1.cs",
+              "RelativeToolTip": "loginform\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T16:41:34.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\Form1.cs",
+              "RelativeDocumentMoniker": "loginform\\Form1.cs",
+              "ToolTip": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\Form1.cs [Design]",
               "RelativeToolTip": "loginform\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-02T19:18:32.852Z",

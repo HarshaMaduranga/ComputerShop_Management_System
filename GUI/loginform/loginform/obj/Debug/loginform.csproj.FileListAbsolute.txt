@@ -8,3 +8,13 @@ C:\Users\Chamodya Munasinghe\Desktop\new\GUI\loginform\loginform\obj\Debug\login
 C:\Users\Chamodya Munasinghe\Desktop\new\GUI\loginform\loginform\obj\Debug\loginform.csproj.CoreCompileInputs.cache
 C:\Users\Chamodya Munasinghe\Desktop\new\GUI\loginform\loginform\obj\Debug\loginform.exe
 C:\Users\Chamodya Munasinghe\Desktop\new\GUI\loginform\loginform\obj\Debug\loginform.pdb
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\bin\Debug\loginform.exe.config
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\bin\Debug\loginform.exe
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\bin\Debug\loginform.pdb
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.csproj.AssemblyReference.cache
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.Form1.resources
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.Properties.Resources.resources
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.csproj.GenerateResource.cache
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.csproj.CoreCompileInputs.cache
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.exe
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.pdb
