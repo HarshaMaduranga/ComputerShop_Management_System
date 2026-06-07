@@ -46,8 +46,8 @@ namespace loginform
             {
                 MessageBox.Show("Login Successful!");
 
-                ////DashboardForm dashboard = new DashboardForm();
-                //dashboard.Show();
+                Dashboard dashboard = new Dashboard();
+                dashboard.Show();
 
                 this.Hide();
             }
