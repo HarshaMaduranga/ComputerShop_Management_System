@@ -38,11 +38,11 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Neusharp", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.White;
             this.label1.Location = new System.Drawing.Point(77, 96);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(673, 40);
+            this.label1.Size = new System.Drawing.Size(647, 32);
             this.label1.TabIndex = 0;
             this.label1.Text = "COMPUTER SHOP MANAGEMENT SYSTEM   ";
             this.label1.Click += new System.EventHandler(this.label1_Click);
@@ -54,7 +54,7 @@
             this.btnProducts.ForeColor = System.Drawing.SystemColors.ButtonFace;
             this.btnProducts.Location = new System.Drawing.Point(84, 246);
             this.btnProducts.Name = "btnProducts";
-            this.btnProducts.Size = new System.Drawing.Size(132, 64);
+            this.btnProducts.Size = new System.Drawing.Size(146, 64);
             this.btnProducts.TabIndex = 1;
             this.btnProducts.Text = "PRODUCTS  ";
             this.btnProducts.UseVisualStyleBackColor = false;
@@ -66,7 +66,7 @@
             this.btnSales.ForeColor = System.Drawing.SystemColors.ButtonFace;
             this.btnSales.Location = new System.Drawing.Point(323, 246);
             this.btnSales.Name = "btnSales";
-            this.btnSales.Size = new System.Drawing.Size(132, 64);
+            this.btnSales.Size = new System.Drawing.Size(138, 64);
             this.btnSales.TabIndex = 2;
             this.btnSales.Text = "SALES";
             this.btnSales.UseVisualStyleBackColor = false;
@@ -87,14 +87,14 @@
             // 
             this.button4.BackColor = System.Drawing.Color.Coral;
             this.button4.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button4.Location = new System.Drawing.Point(715, 20);
+            this.button4.Location = new System.Drawing.Point(704, 20);
             this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(85, 34);
+            this.button4.Size = new System.Drawing.Size(96, 34);
             this.button4.TabIndex = 4;
             this.button4.Text = "LOGOUT";
             this.button4.UseVisualStyleBackColor = false;
             // 
-            // Form1
+            // Dashboard
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -105,7 +105,7 @@
             this.Controls.Add(this.btnSales);
             this.Controls.Add(this.btnProducts);
             this.Controls.Add(this.label1);
-            this.Name = "Form1";
+            this.Name = "Dashboard";
             this.Text = "Dashboard";
             this.ResumeLayout(false);
             this.PerformLayout();
