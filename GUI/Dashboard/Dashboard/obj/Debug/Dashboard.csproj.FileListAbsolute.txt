@@ -1,0 +1,10 @@
+E:\Github Desktop\ComputerShop_Management_System\GUI\Dashboard\Dashboard\bin\Debug\Dashboard.exe.config
+E:\Github Desktop\ComputerShop_Management_System\GUI\Dashboard\Dashboard\bin\Debug\Dashboard.exe
+E:\Github Desktop\ComputerShop_Management_System\GUI\Dashboard\Dashboard\bin\Debug\Dashboard.pdb
+E:\Github Desktop\ComputerShop_Management_System\GUI\Dashboard\Dashboard\obj\Debug\Dashboard.csproj.AssemblyReference.cache
+E:\Github Desktop\ComputerShop_Management_System\GUI\Dashboard\Dashboard\obj\Debug\Dashboard.Dashboard.resources
+E:\Github Desktop\ComputerShop_Management_System\GUI\Dashboard\Dashboard\obj\Debug\Dashboard.Properties.Resources.resources
+E:\Github Desktop\ComputerShop_Management_System\GUI\Dashboard\Dashboard\obj\Debug\Dashboard.csproj.GenerateResource.cache
+E:\Github Desktop\ComputerShop_Management_System\GUI\Dashboard\Dashboard\obj\Debug\Dashboard.csproj.CoreCompileInputs.cache
+E:\Github Desktop\ComputerShop_Management_System\GUI\Dashboard\Dashboard\obj\Debug\Dashboard.exe
+E:\Github Desktop\ComputerShop_Management_System\GUI\Dashboard\Dashboard\obj\Debug\Dashboard.pdb
