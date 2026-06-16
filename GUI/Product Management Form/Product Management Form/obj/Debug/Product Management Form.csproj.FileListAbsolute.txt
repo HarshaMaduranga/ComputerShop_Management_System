@@ -22,3 +22,15 @@ D:\Project\Github\ComputerShop_Management_System\GUI\Product Management Form\Pro
 D:\Project\Github\ComputerShop_Management_System\GUI\Product Management Form\Product Management Form\obj\Debug\Product Management Form.csproj.CoreCompileInputs.cache
 D:\Project\Github\ComputerShop_Management_System\GUI\Product Management Form\Product Management Form\obj\Debug\Product Management Form.exe
 D:\Project\Github\ComputerShop_Management_System\GUI\Product Management Form\Product Management Form\obj\Debug\Product Management Form.pdb
+D:\git hub\ComputerShop_Management_System\GUI\Product Management Form\Product Management Form\bin\Debug\Database1.mdf
+D:\git hub\ComputerShop_Management_System\GUI\Product Management Form\Product Management Form\bin\Debug\Database1_log.ldf
+D:\git hub\ComputerShop_Management_System\GUI\Product Management Form\Product Management Form\bin\Debug\Product Management Form.exe.config
+D:\git hub\ComputerShop_Management_System\GUI\Product Management Form\Product Management Form\bin\Debug\Product Management Form.exe
+D:\git hub\ComputerShop_Management_System\GUI\Product Management Form\Product Management Form\bin\Debug\Product Management Form.pdb
+D:\git hub\ComputerShop_Management_System\GUI\Product Management Form\Product Management Form\obj\Debug\Product Management Form.csproj.AssemblyReference.cache
+D:\git hub\ComputerShop_Management_System\GUI\Product Management Form\Product Management Form\obj\Debug\Product_Management_Form.Form1.resources
+D:\git hub\ComputerShop_Management_System\GUI\Product Management Form\Product Management Form\obj\Debug\Product_Management_Form.Properties.Resources.resources
+D:\git hub\ComputerShop_Management_System\GUI\Product Management Form\Product Management Form\obj\Debug\Product Management Form.csproj.GenerateResource.cache
+D:\git hub\ComputerShop_Management_System\GUI\Product Management Form\Product Management Form\obj\Debug\Product Management Form.csproj.CoreCompileInputs.cache
+D:\git hub\ComputerShop_Management_System\GUI\Product Management Form\Product Management Form\obj\Debug\Product Management Form.exe
+D:\git hub\ComputerShop_Management_System\GUI\Product Management Form\Product Management Form\obj\Debug\Product Management Form.pdb

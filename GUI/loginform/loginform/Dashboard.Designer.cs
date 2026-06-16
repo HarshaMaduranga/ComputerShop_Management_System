@@ -109,6 +109,7 @@
             this.Controls.Add(this.btnProducts);
             this.Controls.Add(this.label1);
             this.Name = "Dashboard";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Dashboard";
             this.Load += new System.EventHandler(this.Dashboard_Load);
             this.ResumeLayout(false);

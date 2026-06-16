@@ -1,13 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\sales Form\\",
+  "WorkspaceRootPath": "D:\\git hub\\ComputerShop_Management_System\\GUI\\sales Form\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{015844D9-7876-4351-927A-0F5911B79B23}|sales Form\\sales Form.csproj|d:\\project\\github\\computershop_management_system\\gui\\sales form\\sales form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{015844D9-7876-4351-927A-0F5911B79B23}|sales Form\\sales Form.csproj|d:\\git hub\\computershop_management_system\\gui\\sales form\\sales form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{015844D9-7876-4351-927A-0F5911B79B23}|sales Form\\sales Form.csproj|solutionrelative:sales form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{015844D9-7876-4351-927A-0F5911B79B23}|sales Form\\sales Form.csproj|D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\sales Form\\sales form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{015844D9-7876-4351-927A-0F5911B79B23}|sales Form\\sales Form.csproj|D:\\git hub\\ComputerShop_Management_System\\GUI\\sales Form\\sales form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{015844D9-7876-4351-927A-0F5911B79B23}|sales Form\\sales Form.csproj|solutionrelative:sales form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -24,9 +24,9 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Form1.cs",
-              "DocumentMoniker": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\sales Form\\sales Form\\Form1.cs",
+              "DocumentMoniker": "D:\\git hub\\ComputerShop_Management_System\\GUI\\sales Form\\sales Form\\Form1.cs",
               "RelativeDocumentMoniker": "sales Form\\Form1.cs",
-              "ToolTip": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\sales Form\\sales Form\\Form1.cs",
+              "ToolTip": "D:\\git hub\\ComputerShop_Management_System\\GUI\\sales Form\\sales Form\\Form1.cs",
               "RelativeToolTip": "sales Form\\Form1.cs",
               "ViewState": "AgIAABgAAAAAAAAAAAAuwCQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -38,9 +38,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\sales Form\\sales Form\\Form1.cs",
+              "DocumentMoniker": "D:\\git hub\\ComputerShop_Management_System\\GUI\\sales Form\\sales Form\\Form1.cs",
               "RelativeDocumentMoniker": "sales Form\\Form1.cs",
-              "ToolTip": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\sales Form\\sales Form\\Form1.cs [Design]",
+              "ToolTip": "D:\\git hub\\ComputerShop_Management_System\\GUI\\sales Form\\sales Form\\Form1.cs [Design]",
               "RelativeToolTip": "sales Form\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-02T07:09:06.62Z",
