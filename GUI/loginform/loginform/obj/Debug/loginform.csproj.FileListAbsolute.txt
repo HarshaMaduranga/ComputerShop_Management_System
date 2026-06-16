@@ -12,7 +12,6 @@ D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\bin\Deb
 D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\bin\Debug\loginform.exe
 D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\bin\Debug\loginform.pdb
 D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.csproj.AssemblyReference.cache
-D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.Form1.resources
 D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.Properties.Resources.resources
 D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.csproj.GenerateResource.cache
 D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.csproj.CoreCompileInputs.cache
@@ -31,3 +30,7 @@ E:\Github Desktop\ComputerShop_Management_System\GUI\loginform\loginform\obj\Deb
 E:\Github Desktop\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.login.resources
 E:\Github Desktop\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.product.resources
 E:\Github Desktop\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.sale.resources
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.Dashboard.resources
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.sale.resources
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.product.resources
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.login.resources
