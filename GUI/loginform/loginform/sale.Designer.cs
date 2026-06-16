@@ -564,6 +564,7 @@
             this.Controls.Add(this.label1);
             this.ForeColor = System.Drawing.SystemColors.ControlLight;
             this.Name = "sale";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Form1";
             this.Load += new System.EventHandler(this.sale_Load);
             this.groupBox1.ResumeLayout(false);

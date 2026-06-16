@@ -34,9 +34,9 @@
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
-            this.txtProid = new System.Windows.Forms.TextBox();
-            this.txtProName = new System.Windows.Forms.TextBox();
-            this.texPrice = new System.Windows.Forms.TextBox();
+            this.txtProductID = new System.Windows.Forms.TextBox();
+            this.txtProductName = new System.Windows.Forms.TextBox();
+            this.txtPrice = new System.Windows.Forms.TextBox();
             this.txtQuantity = new System.Windows.Forms.TextBox();
             this.button1 = new System.Windows.Forms.Button();
             this.button2 = new System.Windows.Forms.Button();
@@ -98,32 +98,32 @@
             this.label5.TabIndex = 4;
             this.label5.Text = "Quantity :";
             // 
-            // txtProid
+            // txtProductID
             // 
-            this.txtProid.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtProid.Location = new System.Drawing.Point(285, 126);
-            this.txtProid.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.txtProid.Name = "txtProid";
-            this.txtProid.Size = new System.Drawing.Size(533, 27);
-            this.txtProid.TabIndex = 5;
+            this.txtProductID.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProductID.Location = new System.Drawing.Point(285, 126);
+            this.txtProductID.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtProductID.Name = "txtProductID";
+            this.txtProductID.Size = new System.Drawing.Size(533, 27);
+            this.txtProductID.TabIndex = 5;
             // 
-            // txtProName
+            // txtProductName
             // 
-            this.txtProName.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtProName.Location = new System.Drawing.Point(285, 180);
-            this.txtProName.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.txtProName.Name = "txtProName";
-            this.txtProName.Size = new System.Drawing.Size(533, 27);
-            this.txtProName.TabIndex = 6;
+            this.txtProductName.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtProductName.Location = new System.Drawing.Point(285, 180);
+            this.txtProductName.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtProductName.Name = "txtProductName";
+            this.txtProductName.Size = new System.Drawing.Size(533, 27);
+            this.txtProductName.TabIndex = 6;
             // 
-            // texPrice
+            // txtPrice
             // 
-            this.texPrice.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.texPrice.Location = new System.Drawing.Point(285, 238);
-            this.texPrice.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.texPrice.Name = "texPrice";
-            this.texPrice.Size = new System.Drawing.Size(533, 27);
-            this.texPrice.TabIndex = 7;
+            this.txtPrice.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtPrice.Location = new System.Drawing.Point(285, 238);
+            this.txtPrice.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtPrice.Name = "txtPrice";
+            this.txtPrice.Size = new System.Drawing.Size(533, 27);
+            this.txtPrice.TabIndex = 7;
             // 
             // txtQuantity
             // 
@@ -213,6 +213,7 @@
             this.button5.TabIndex = 14;
             this.button5.Text = "Exit";
             this.button5.UseVisualStyleBackColor = false;
+            this.button5.Click += new System.EventHandler(this.button5_Click);
             // 
             // button6
             // 
@@ -243,9 +244,9 @@
             this.Controls.Add(this.button2);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.txtQuantity);
-            this.Controls.Add(this.texPrice);
-            this.Controls.Add(this.txtProName);
-            this.Controls.Add(this.txtProid);
+            this.Controls.Add(this.txtPrice);
+            this.Controls.Add(this.txtProductName);
+            this.Controls.Add(this.txtProductID);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
@@ -253,6 +254,7 @@
             this.Controls.Add(this.label1);
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "product";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Product Management Form";
             this.Load += new System.EventHandler(this.product_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
@@ -268,9 +270,9 @@
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.TextBox txtProid;
-        private System.Windows.Forms.TextBox txtProName;
-        private System.Windows.Forms.TextBox texPrice;
+        private System.Windows.Forms.TextBox txtProductID;
+        private System.Windows.Forms.TextBox txtProductName;
+        private System.Windows.Forms.TextBox txtPrice;
         private System.Windows.Forms.TextBox txtQuantity;
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Button button2;

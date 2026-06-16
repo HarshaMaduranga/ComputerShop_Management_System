@@ -14,54 +14,45 @@ namespace loginform
     public partial class product : Form
     {
 
-        SqlConnection con = new SqlConnection(
-        @"Data Source=(localdb)\MSSQLLocalDB;
-        Initial Catalog=LibraryDB;
-        Integrated Security=True");
+        SqlConnection con = new SqlConnection(@"Data Source=(LocalDB)\MSSQLLocalDB;Initial Catalog=ComputerShopManagementSystem;Integrated Security=True");
 
         public product()
         {
             InitializeComponent();
 
-            //LoadData();
+            LoadData();
         }
 
-        /*void LoadData()
+        private void LoadData()
         {
             SqlDataAdapter da = new SqlDataAdapter(
-            "SELECT productId, productName, price, quantity FROM product", con);
+                "SELECT * FROM Product", con);
 
             DataTable dt = new DataTable();
-
             da.Fill(dt);
 
             dataGridView1.DataSource = dt;
-        }*/
+        }
 
         private void button1_Click(object sender, EventArgs e)
         {
             con.Open();
 
             SqlCommand cmd = new SqlCommand(
-            "INSERT INTO product(productId,productName,price,quantity) VALUES (@productId,@productName,@price,@quantity)", con);
+                "INSERT INTO Product VALUES(@id,@name,@price,@qty)", con);
 
-            cmd.Parameters.AddWithValue("@productId", txtProid.Text);
-            cmd.Parameters.AddWithValue("@productName", txtProName.Text);
-            cmd.Parameters.AddWithValue("@price", texPrice.Text);
-            cmd.Parameters.AddWithValue("@quantity", txtQuantity.Text);
+            cmd.Parameters.AddWithValue("@id", txtProductID.Text);
+            cmd.Parameters.AddWithValue("@name", txtProductName.Text);
+            cmd.Parameters.AddWithValue("@price", txtPrice.Text);
+            cmd.Parameters.AddWithValue("@qty", txtQuantity.Text);
 
             cmd.ExecuteNonQuery();
 
-            MessageBox.Show("Data Saved");
-
-            //LoadData();
-
-            txtProid.Clear();
-            txtProName.Clear();
-            texPrice.Clear();
-            txtQuantity.Clear();
-
             con.Close();
+
+            MessageBox.Show("Product Added");
+
+            LoadData();
         }
 
         private void button2_Click(object sender, EventArgs e)
@@ -69,17 +60,17 @@ namespace loginform
             con.Open();
 
             SqlCommand cmd = new SqlCommand(
-            "SELECT * FROM product WHERE productId=@productId", con);
+            "SELECT * FROM product WHERE ProductId=@productId", con);
 
-            cmd.Parameters.AddWithValue("@productId", txtProid.Text);
+            cmd.Parameters.AddWithValue("@productId", txtProductID.Text);
 
             SqlDataReader dr = cmd.ExecuteReader();
 
             if (dr.Read())
             {
-                txtProName.Text = dr["productName"].ToString();
-                texPrice.Text = dr["price"].ToString();
-                txtQuantity.Text = dr["quantity"].ToString();
+                txtProductName.Text = dr["ProductName"].ToString();
+                txtPrice.Text = dr["Price"].ToString();
+                txtQuantity.Text = dr["Quantiy"].ToString();
             }
             else
             {
@@ -99,12 +90,12 @@ namespace loginform
             con.Open();
 
             SqlCommand cmd = new SqlCommand(
-            "UPDATE product SET productName=@productName, price=@price, quantity=@quantity WHERE productId=@productId", con);
+            "UPDATE product SET ProductName=@productName, Price=@price, Quantiy=@quantity WHERE ProductId=@productId", con);
 
-            cmd.Parameters.AddWithValue("@productId", txtProid.Text);
-            cmd.Parameters.AddWithValue("@productName", txtProName.Text);
-            cmd.Parameters.AddWithValue("@price", texPrice.Text);
-            cmd.Parameters.AddWithValue("@quantity", txtQuantity.Text);
+            cmd.Parameters.AddWithValue("@ProductId", txtProductID.Text);
+            cmd.Parameters.AddWithValue("@ProductName", txtProductName.Text);
+            cmd.Parameters.AddWithValue("@Price", txtPrice.Text);
+            cmd.Parameters.AddWithValue("@Quantity", txtQuantity.Text);
 
             cmd.ExecuteNonQuery();
 
@@ -112,11 +103,11 @@ namespace loginform
 
             MessageBox.Show("Data Updated");
 
-            //LoadData();
+            LoadData();
 
-            txtProid.Clear();
-            txtProName.Clear();
-            texPrice.Clear();
+            txtProductID.Clear();
+            txtProductName.Clear();
+            txtPrice.Clear();
             txtQuantity.Clear();
         }
 
@@ -125,9 +116,9 @@ namespace loginform
             con.Open();
 
             SqlCommand cmd = new SqlCommand(
-            "DELETE FROM product WHERE productId=@productId", con);
+            "DELETE FROM Product WHERE ProductId=@productId", con);
 
-            cmd.Parameters.AddWithValue("@productId", txtProid.Text);
+            cmd.Parameters.AddWithValue("@productId", txtProductID.Text);
 
             cmd.ExecuteNonQuery();
 
@@ -135,25 +126,33 @@ namespace loginform
 
             MessageBox.Show("Data Deleted");
 
-            //LoadData();
+            LoadData();
 
-            txtProid.Clear();
-            txtProName.Clear();
-            texPrice.Clear();
+            txtProductID.Clear();
+            txtProductName.Clear();
+            txtPrice.Clear();
             txtQuantity.Clear();
         }
 
         private void button6_Click(object sender, EventArgs e)
         {
-            txtProid.Clear();
-            txtProName.Clear();
-            texPrice.Clear();
+            txtProductID.Clear();
+            txtProductName.Clear();
+            txtPrice.Clear();
             txtQuantity.Clear();
         }
 
         private void product_Load(object sender, EventArgs e)
         {
 
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            Dashboard dashboard= new Dashboard();
+            dashboard.Show();
+
+            this.Hide();
         }
     }
 }

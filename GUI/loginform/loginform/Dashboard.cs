@@ -31,12 +31,16 @@ namespace loginform
         {
             product productForm = new product();
             productForm.Show();
+
+            this.Hide();
         }
 
         private void btnSales_Click(object sender, EventArgs e)
         {
             sale salesForm = new sale();
             salesForm.Show();
+
+            this.Hide();
         }
 
         private void button4_Click(object sender, EventArgs e)

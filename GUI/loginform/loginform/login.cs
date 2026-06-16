@@ -35,6 +35,8 @@ namespace loginform
         {
                 Dashboard mainDashboard = new Dashboard();
                 mainDashboard.Show();
+
+            this.Hide();
               
         }
     }

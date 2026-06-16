@@ -33,7 +33,7 @@ namespace Product_Management_Form
 
             DataTable dt = new DataTable();
 
-            da.Fill(dt);
+             da.Fill(dt);
 
             dataGridView1.DataSource = dt;
         }
