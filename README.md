@@ -87,18 +87,6 @@ Compiles critical data into daily sales summaries, monthly performance reviews, 
 
 ---
 
-## 🖱️ System Flow
-
-```
-┌─────────────┐     ┌───────────┐     ┌──────────────────────┐
-│  Login Page │────▶│ Dashboard │────▶│  Product Management  │
-└─────────────┘     └───────────┘     └──────────────────────┘
-                          │
-                          ├──────────────────────▶ Sales Form
-                          │
-                          └──────────────────────▶ Reports Interface
-```
-
 ### 📄 Screen Descriptions
 
 **🔑 Login Page**
@@ -142,6 +130,4 @@ Provides controls to filter and pull data summaries for Products, Customers, or 
 
 ---
 
-<p align="center">
-  Made with ❤️ by the APEX Development Team
-</p>
+
