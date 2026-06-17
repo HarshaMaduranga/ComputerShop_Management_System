@@ -50,3 +50,15 @@ D:\git hub\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\logi
 D:\git hub\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.exe
 D:\git hub\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.pdb
 >>>>>>> 4ea0561e49f3537aba7e2e2318279d8995c6b131
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\bin\Debug\Bunifu.Licensing.dll
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\bin\Debug\Bunifu.UI.WinForms.dll
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\bin\Debug\Guna.UI2.dll
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\bin\Debug\Newtonsoft.Json.dll
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\bin\Debug\System.CodeDom.dll
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\bin\Debug\Bunifu.UI.WinForms.xml
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\bin\Debug\Newtonsoft.Json.xml
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\bin\Debug\System.CodeDom.xml
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\obj\Debug\loginform.csproj.Up2Date
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\bin\Debug\System.dll
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\bin\Debug\ThemeController.dll
+D:\Project\Github\ComputerShop_Management_System\GUI\loginform\loginform\bin\Debug\System.xml

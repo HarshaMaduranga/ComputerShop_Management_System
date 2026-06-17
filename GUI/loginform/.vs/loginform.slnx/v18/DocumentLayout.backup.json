@@ -1,6 +1,5 @@
 {
   "Version": 1,
-<<<<<<< HEAD
   "WorkspaceRootPath": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\",
   "Documents": [
     {
@@ -8,47 +7,8 @@
       "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-=======
-  "WorkspaceRootPath": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|d:\\git hub\\computershop_management_system\\gui\\loginform\\loginform\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
->>>>>>> 4ea0561e49f3537aba7e2e2318279d8995c6b131
+      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|d:\\project\\github\\computershop_management_system\\gui\\loginform\\loginform\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -58,7 +18,6 @@
       "DocumentGroups": [
         {
           "DockedWidth": 337,
-<<<<<<< HEAD
           "SelectedChildIndex": 0,
           "Children": [
             {
@@ -69,126 +28,26 @@
               "RelativeDocumentMoniker": "loginform\\login.cs",
               "ToolTip": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\login.cs [Design]",
               "RelativeToolTip": "loginform\\login.cs [Design]",
-=======
-          "SelectedChildIndex": 7,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "sale.cs",
-              "DocumentMoniker": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\sale.cs",
-              "RelativeDocumentMoniker": "loginform\\sale.cs",
-              "ToolTip": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\sale.cs",
-              "RelativeToolTip": "loginform\\sale.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAASwCkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T20:15:01.325Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Dashboard.cs",
-              "DocumentMoniker": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\Dashboard.cs",
-              "RelativeDocumentMoniker": "loginform\\Dashboard.cs",
-              "ToolTip": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\Dashboard.cs",
-              "RelativeToolTip": "loginform\\Dashboard.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAIwBoAAAAAAAAAAAAAAA==",
->>>>>>> 4ea0561e49f3537aba7e2e2318279d8995c6b131
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T20:04:14.573Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "product.cs",
-              "DocumentMoniker": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\product.cs",
-              "RelativeDocumentMoniker": "loginform\\product.cs",
-              "ToolTip": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\product.cs",
-              "RelativeToolTip": "loginform\\product.cs",
-              "ViewState": "AgIAAIIAAAAAAAAAAAASwJIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T17:22:56.203Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "sale.cs [Design]",
-              "DocumentMoniker": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\sale.cs",
-              "RelativeDocumentMoniker": "loginform\\sale.cs",
-              "ToolTip": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\sale.cs [Design]",
-              "RelativeToolTip": "loginform\\sale.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T17:20:53.799Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\Program.cs",
-              "RelativeDocumentMoniker": "loginform\\Program.cs",
-              "ToolTip": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\Program.cs",
-              "RelativeToolTip": "loginform\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T17:20:50.852Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "product.cs [Design]",
-              "DocumentMoniker": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\product.cs",
-              "RelativeDocumentMoniker": "loginform\\product.cs",
-              "ToolTip": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\product.cs [Design]",
-              "RelativeToolTip": "loginform\\product.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T17:20:48.365Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Dashboard.cs [Design]",
-              "DocumentMoniker": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\Dashboard.cs",
-              "RelativeDocumentMoniker": "loginform\\Dashboard.cs",
-              "ToolTip": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\Dashboard.cs [Design]",
-              "RelativeToolTip": "loginform\\Dashboard.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T17:20:43.279Z"
-            },
-            {
-              "$type": "Document",
-<<<<<<< HEAD
-              "DocumentIndex": 1,
-              "Title": "login.cs",
-              "DocumentMoniker": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\login.cs",
-              "RelativeDocumentMoniker": "loginform\\login.cs",
-              "ToolTip": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\login.cs",
-              "RelativeToolTip": "loginform\\login.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAA0wCUAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-05T16:41:34.024Z"
-=======
-              "DocumentIndex": 0,
-              "Title": "login.cs [Design]",
-              "DocumentMoniker": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\login.cs",
-              "RelativeDocumentMoniker": "loginform\\login.cs",
-              "ToolTip": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\login.cs [Design]",
-              "RelativeToolTip": "loginform\\login.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T15:05:33.488Z",
+              "WhenOpened": "2026-06-17T07:43:04.861Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "login.cs",
-              "DocumentMoniker": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\login.cs",
-              "RelativeDocumentMoniker": "loginform\\login.cs",
-              "ToolTip": "D:\\git hub\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\login.cs",
-              "RelativeToolTip": "loginform\\login.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "login.Designer.cs",
+              "DocumentMoniker": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\login.Designer.cs",
+              "RelativeDocumentMoniker": "loginform\\login.Designer.cs",
+              "ToolTip": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\login.Designer.cs",
+              "RelativeToolTip": "loginform\\login.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T15:05:35.38Z"
->>>>>>> 4ea0561e49f3537aba7e2e2318279d8995c6b131
+              "WhenOpened": "2026-06-17T07:43:01.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             }
           ]
         }
