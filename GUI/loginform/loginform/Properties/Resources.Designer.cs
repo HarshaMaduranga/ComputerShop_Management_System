@@ -99,5 +99,35 @@ namespace loginform.Properties {
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap WhatsApp_Image_2026_06_17_at_14_14_12 {
+            get {
+                object obj = ResourceManager.GetObject("WhatsApp Image 2026-06-17 at 14.14.12", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap WhatsApp_Image_2026_06_17_at_14_19_15 {
+            get {
+                object obj = ResourceManager.GetObject("WhatsApp Image 2026-06-17 at 14.19.15", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap WhatsApp_Image_2026_06_17_at_16_52_54 {
+            get {
+                object obj = ResourceManager.GetObject("WhatsApp Image 2026-06-17 at 16.52.54", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
     }
 }

@@ -3,12 +3,24 @@
   "WorkspaceRootPath": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|d:\\project\\github\\computershop_management_system\\gui\\loginform\\loginform\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|d:\\project\\github\\computershop_management_system\\gui\\loginform\\loginform\\dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|d:\\project\\github\\computershop_management_system\\gui\\loginform\\loginform\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|d:\\project\\github\\computershop_management_system\\gui\\loginform\\loginform\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|d:\\project\\github\\computershop_management_system\\gui\\loginform\\loginform\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|d:\\project\\github\\computershop_management_system\\gui\\loginform\\loginform\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{547DA3CB-1BD0-438D-B2FA-D63919031D41}|loginform\\loginform.csproj|solutionrelative:loginform\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,7 +38,45 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dashboard.Designer.cs",
+              "DocumentMoniker": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\Dashboard.Designer.cs",
+              "RelativeDocumentMoniker": "loginform\\Dashboard.Designer.cs",
+              "ToolTip": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\Dashboard.Designer.cs*",
+              "RelativeToolTip": "loginform\\Dashboard.Designer.cs*",
+              "ViewState": "AgIAALsAAAAAAAAAAAAQwMgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T11:37:20.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\Dashboard.cs",
+              "RelativeDocumentMoniker": "loginform\\Dashboard.cs",
+              "ToolTip": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\Dashboard.cs*",
+              "RelativeToolTip": "loginform\\Dashboard.cs*",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAcwEwAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T08:27:31.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\Dashboard.cs",
+              "RelativeDocumentMoniker": "loginform\\Dashboard.cs",
+              "ToolTip": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\Dashboard.cs [Design]*",
+              "RelativeToolTip": "loginform\\Dashboard.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T08:27:28.615Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "login.cs",
               "DocumentMoniker": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\login.cs",
               "RelativeDocumentMoniker": "loginform\\login.cs",
@@ -39,7 +89,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "login.cs [Design]",
               "DocumentMoniker": "D:\\Project\\Github\\ComputerShop_Management_System\\GUI\\loginform\\loginform\\login.cs",
               "RelativeDocumentMoniker": "loginform\\login.cs",
