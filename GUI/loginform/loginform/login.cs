@@ -27,7 +27,7 @@ namespace loginform
             }
 
             // Dummy Authentication (Replace "admin" with your desired credentials or database check)
-            if (guna2TextBox1.Text == "admin" && guna2TextBox2.Text == "password")
+            if (guna2TextBox1.Text == "admin" && guna2TextBox2.Text == "1234")
             {
                 MessageBox.Show("Login Successful!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
@@ -52,6 +52,25 @@ namespace loginform
 
         private void guna2TextBox2_TextChanged(object sender, EventArgs e)
         {
+        }
+
+        private void guna2ToggleSwitch1_CheckedChanged(object sender, EventArgs e)
+        {
+            // If the switch is turned ON, reveal the password text
+            if (guna2ToggleSwitch1.Checked)
+            {
+                guna2TextBox2.UseSystemPasswordChar = false;
+            }
+            // If the switch is turned OFF, mask the password text with dots
+            else
+            {
+                guna2TextBox2.UseSystemPasswordChar = true;
+            }
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
