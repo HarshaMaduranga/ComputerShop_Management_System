@@ -63,9 +63,39 @@ namespace loginform.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap _1077114 {
+            get {
+                object obj = ResourceManager.GetObject("1077114", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap d5145dbba2f8465d83a9326a5595007d {
             get {
                 object obj = ResourceManager.GetObject("d5145dbba2f8465d83a9326a5595007d", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap pngtree_vector_lock_icon_png_image_515444 {
+            get {
+                object obj = ResourceManager.GetObject("pngtree-vector-lock-icon-png-image_515444", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap pngtree_vector_lock_icon_png_image_515444__1__removebg_preview {
+            get {
+                object obj = ResourceManager.GetObject("pngtree-vector-lock-icon-png-image_515444__1_-removebg-preview", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
