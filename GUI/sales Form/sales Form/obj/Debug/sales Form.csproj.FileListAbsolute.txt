@@ -1,0 +1,20 @@
+E:\Github Desktop\ComputerShop_Management_System\GUI\sales Form\sales Form\bin\Debug\sales Form.exe.config
+E:\Github Desktop\ComputerShop_Management_System\GUI\sales Form\sales Form\bin\Debug\sales Form.exe
+E:\Github Desktop\ComputerShop_Management_System\GUI\sales Form\sales Form\bin\Debug\sales Form.pdb
+E:\Github Desktop\ComputerShop_Management_System\GUI\sales Form\sales Form\obj\Debug\sales Form.csproj.AssemblyReference.cache
+E:\Github Desktop\ComputerShop_Management_System\GUI\sales Form\sales Form\obj\Debug\sales_Form.Form1.resources
+E:\Github Desktop\ComputerShop_Management_System\GUI\sales Form\sales Form\obj\Debug\sales_Form.Properties.Resources.resources
+E:\Github Desktop\ComputerShop_Management_System\GUI\sales Form\sales Form\obj\Debug\sales Form.csproj.GenerateResource.cache
+E:\Github Desktop\ComputerShop_Management_System\GUI\sales Form\sales Form\obj\Debug\sales Form.csproj.CoreCompileInputs.cache
+E:\Github Desktop\ComputerShop_Management_System\GUI\sales Form\sales Form\obj\Debug\sales Form.exe
+E:\Github Desktop\ComputerShop_Management_System\GUI\sales Form\sales Form\obj\Debug\sales Form.pdb
+D:\git hub\ComputerShop_Management_System\GUI\sales Form\sales Form\bin\Debug\sales Form.exe.config
+D:\git hub\ComputerShop_Management_System\GUI\sales Form\sales Form\bin\Debug\sales Form.exe
+D:\git hub\ComputerShop_Management_System\GUI\sales Form\sales Form\bin\Debug\sales Form.pdb
+D:\git hub\ComputerShop_Management_System\GUI\sales Form\sales Form\obj\Debug\sales Form.csproj.AssemblyReference.cache
+D:\git hub\ComputerShop_Management_System\GUI\sales Form\sales Form\obj\Debug\sales_Form.Form1.resources
+D:\git hub\ComputerShop_Management_System\GUI\sales Form\sales Form\obj\Debug\sales_Form.Properties.Resources.resources
+D:\git hub\ComputerShop_Management_System\GUI\sales Form\sales Form\obj\Debug\sales Form.csproj.GenerateResource.cache
+D:\git hub\ComputerShop_Management_System\GUI\sales Form\sales Form\obj\Debug\sales Form.csproj.CoreCompileInputs.cache
+D:\git hub\ComputerShop_Management_System\GUI\sales Form\sales Form\obj\Debug\sales Form.exe
+D:\git hub\ComputerShop_Management_System\GUI\sales Form\sales Form\obj\Debug\sales Form.pdb
