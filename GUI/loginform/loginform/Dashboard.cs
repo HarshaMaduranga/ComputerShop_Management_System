@@ -47,5 +47,17 @@ namespace loginform
         {
             
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        private void btnReports_Click(object sender, EventArgs e)
+        {
+            Reports report= new Reports();
+            report.Show();
+            this.Hide();
+        }
     }
 }
