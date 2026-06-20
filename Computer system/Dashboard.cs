@@ -45,7 +45,18 @@ namespace loginform
 
         private void button4_Click(object sender, EventArgs e)
         {
-            
+            DialogResult confirm = MessageBox.Show(
+        "Are you sure you want to logout?",
+        "Logout",
+        MessageBoxButtons.YesNo,
+        MessageBoxIcon.Question);
+
+            if (confirm == DialogResult.Yes)
+            {
+                login loginForm = new login();
+                loginForm.Show();
+                this.Close();
+            }
         }
 
         private void button1_Click(object sender, EventArgs e)

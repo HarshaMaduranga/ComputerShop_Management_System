@@ -74,6 +74,7 @@
             // 
             // label1
             // 
+            this.label1.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.label1.AutoSize = true;
             this.label1.BackColor = System.Drawing.Color.Transparent;
             this.label1.Font = new System.Drawing.Font("Franklin Gothic Medium Cond", 22.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -81,10 +82,12 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(403, 43);
             this.label1.TabIndex = 0;
-            this.label1.Text = "SALES MANADEMENT FORM";
+            this.label1.Text = "SALES MANAGEMENT FORM";
             // 
             // groupBox1
             // 
+            this.groupBox1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.groupBox1.BackColor = System.Drawing.Color.Transparent;
             this.groupBox1.Controls.Add(this.btnCustomerAdd);
             this.groupBox1.Controls.Add(this.txtEmail);
@@ -193,6 +196,8 @@
             // 
             // groupBox2
             // 
+            this.groupBox2.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.groupBox2.BackColor = System.Drawing.Color.Transparent;
             this.groupBox2.Controls.Add(this.button6);
             this.groupBox2.Controls.Add(this.txtBaQa);
@@ -287,7 +292,7 @@
             // 
             this.comboProductId.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Italic | System.Drawing.FontStyle.Underline))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.comboProductId.FormattingEnabled = true;
-            this.comboProductId.Location = new System.Drawing.Point(173, 33);
+            this.comboProductId.Location = new System.Drawing.Point(188, 33);
             this.comboProductId.Name = "comboProductId";
             this.comboProductId.Size = new System.Drawing.Size(289, 28);
             this.comboProductId.TabIndex = 21;
@@ -308,7 +313,7 @@
             // txtQuantity
             // 
             this.txtQuantity.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Italic | System.Drawing.FontStyle.Underline))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtQuantity.Location = new System.Drawing.Point(173, 106);
+            this.txtQuantity.Location = new System.Drawing.Point(188, 105);
             this.txtQuantity.Name = "txtQuantity";
             this.txtQuantity.Size = new System.Drawing.Size(289, 27);
             this.txtQuantity.TabIndex = 8;
@@ -316,7 +321,7 @@
             // txtPrice
             // 
             this.txtPrice.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Italic | System.Drawing.FontStyle.Underline))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtPrice.Location = new System.Drawing.Point(173, 70);
+            this.txtPrice.Location = new System.Drawing.Point(188, 68);
             this.txtPrice.Name = "txtPrice";
             this.txtPrice.Size = new System.Drawing.Size(289, 27);
             this.txtPrice.TabIndex = 7;
