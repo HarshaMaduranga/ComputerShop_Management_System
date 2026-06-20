@@ -1,0 +1,36 @@
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\Computer system.exe.config
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\Computer system.exe
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\Computer system.pdb
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\bin\Debug\stdole.dll
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\obj\Debug\Computer system.csproj.AssemblyReference.cache
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\obj\Debug\Computer_system.CustomerReport.resources
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\obj\Debug\loginform.Dashboard.resources
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\obj\Debug\loginform.login.resources
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\obj\Debug\loginform.Payment.resources
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\obj\Debug\loginform.product.resources
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\obj\Debug\Computer_system.ProductReport.resources
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\obj\Debug\Computer_system.Properties.Resources.resources
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\obj\Debug\loginform.Reports.resources
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\obj\Debug\loginform.sale.resources
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\obj\Debug\Computer_system.SalesReport.resources
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\obj\Debug\Computer system.csproj.GenerateResource.cache
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\obj\Debug\Computer system.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\obj\Debug\Computer.17534859.Up2Date
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\obj\Debug\Computer system.exe
+C:\Users\ASUS\OneDrive\Desktop\Group 12 Shop Management System\Group 12 Shop Management System\Computer system\obj\Debug\Computer system.pdb
