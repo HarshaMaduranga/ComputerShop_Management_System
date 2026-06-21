@@ -18,7 +18,7 @@
 - [Core Features](#-core-features)
 - [Technology Stack](#-technology-stack)
 - [System Flow](#-system-flow)
-- [Future Enhancements](#-future-enhancements)
+- [Getting Started](#-getting-started)
 - [Developers](#-developers)
 
 ---
@@ -106,13 +106,60 @@ Provides controls to filter and pull data summaries for Products, Customers, or 
 
 ---
 
-## 🚀 Future Enhancements
+## 🚀 Getting Started
 
-- [ ] **Barcode Scanner Integration** — Hardware scanning workflows to accelerate product identification and reduce customer wait times
-- [ ] **Customer & Supplier Management Modules** — Dedicated sub-systems to monitor individual customer purchase histories and manage supplier pipelines
-- [ ] **Email Invoice Generation** — Automatic digital invoice receipts routed directly to customer email inboxes post-purchase
-- [ ] **Cloud Database Support** — Upgraded storage to a secure cloud backend for global accessibility and reliable off-site data preservation
-- [ ] **Mobile Companion Application** — Secondary mobile app to let managers track shop performance remotely on the go
+Follow the steps below to configure and run the application on your local machine.
+
+### 1. Prerequisites
+
+Before launching the application, ensure the following are installed:
+
+| Requirement | Details |
+|---|---|
+| **Visual Studio** | 2022 or newer recommended |
+| **.NET Framework** | Compatible version for the project |
+| **Microsoft SQL Server** | Local instance required |
+| **SSMS** | SQL Server Management Studio for database setup |
+
+### 2. Database Setup
+
+1. Open **SQL Server Management Studio (SSMS)** and connect to your local SQL Server instance.
+2. Navigate to the project root directory and open the **`database`** folder.
+3. Open the `.sql` script file found inside that folder using SSMS.
+4. Press **F5** to execute the script — this will automatically create the required database, tables (`Products`, `Sales`, `Users`, `Reports`), and all supporting structures.
+5. If needed, update the **connection string** in the application's `App.config` file to match your local SQL Server instance name.
+
+### 3. Launch the Application
+
+1. Navigate to the project's root folder.
+2. Locate and double-click the solution file:
+   ```
+   Computer System.slnx
+   ```
+3. The full project workspace will open in Visual Studio.
+4. Allow Visual Studio to **restore any missing dependencies or packages** if prompted.
+5. Click the **Start** button (or press **F5**) in the top toolbar to build and run the application.
+
+### 4. Default Login Credentials
+
+Once the application launches, use the following administrator credentials at the login screen:
+
+| Field | Value |
+|---|---|
+| **Username** | `Admin` |
+| **Password** | `1234` |
+
+> ⚠️ It is recommended to change the default password after your first login for security purposes.
+
+### 5. System Modules & Navigation
+
+After logging in, use the main **Dashboard** to access the following modules:
+
+| Module | Description |
+|---|---|
+| 📦 **Product Management** | Add, update, or delete stock items |
+| 💰 **Sales Management** | Process transactions, calculate totals, and complete checkouts |
+| 📊 **Reports** | View and generate sales and inventory performance records |
 
 ---
 
@@ -129,5 +176,3 @@ Provides controls to filter and pull data summaries for Products, Customers, or 
 </table>
 
 ---
-
-
