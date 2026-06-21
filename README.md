@@ -170,7 +170,7 @@ After logging in, use the main **Dashboard** to access the following modules:
     <td align="center"><b>Harsha Maduranga</b></td>
     <td align="center"><b>Sahan Maduranga</b></td>
     <td align="center"><b>Kavindu Sadan</b></td>
-    <td align="center"><b>Swnuri Chamodya</b></td>
+    <td align="center"><b>Senuri Chamodya</b></td>
     <td align="center"><b>Tharushi Nethmini</b></td>
   </tr>
 </table>
